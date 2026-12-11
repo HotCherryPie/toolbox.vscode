@@ -1,0 +1,55 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"
+  },
+
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+  "files.associations": {
+    // https://docs.npmjs.com/cli/v6/configuring-npm/npmrc
+    //  "All npm config files are an ini-formatted list of key = value parameters"
+    ".npmrc": "ini"
+  },
+
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+
+  "json.schemaDownload.trustedDomains": {
+    "https://nodejs.org/docs/": true,
+    "https://raw.githubusercontent.com/streetsidesoftware/cspell/": true
+  },
+
+  "npm.scriptRunner": "npm",
+
+  "prettier.enable": true,
+  "prettier.useEditorConfig": false,
+
+  "eslint.enable": true,
+  "eslint.format.enable": true,
+  "eslint.runtime": "node",
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}

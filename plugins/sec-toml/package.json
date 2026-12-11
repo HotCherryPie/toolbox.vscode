@@ -1,0 +1,20 @@
+{
+  "name": "sec-toml",
+  "displayName": "SEC TOML",
+  "description": "Secure TOML files",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.140.0"
+  },
+  "main": "./lib/extension.ts",
+  "browser": "./lib/extension.ts",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extends": [
+    "@(67)/configs.js/tsconfig.base.json",
+    "@(67)/configs.js/tsconfig.base.node@24.json"
+  ],
+  "include": ["./plugins/**/*"],
+
+  "compilerOptions": {
+    // Without this `*.tsbuildinfo` file will be created on project root.
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.plugins.tsbuildinfo",
+
+    "composite": true,
+    "noEmit": true,
+
+    "types": ["node", "vscode"]
+  }
+}
