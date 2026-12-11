@@ -1,8 +1,11 @@
 {
   "name": "sec-toml",
+  "publisher": "67",
+  "version": "0.0.1",
   "displayName": "SEC TOML",
   "description": "Secure TOML files",
-  "version": "0.0.1",
+  "private": true,
+  "type": "module",
   "engines": {
     "vscode": "^1.140.0"
   },

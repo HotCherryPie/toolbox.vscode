@@ -1,0 +1,34 @@
+{
+  "name": "codeowners-buddy",
+  "publisher": "67",
+  "version": "1.0.0",
+  "displayName": "CODEOWNERS Buddy",
+  "description": "Shows the GitLab code owners of the active file in the status bar.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "vscode": "^1.115.0"
+  },
+  "main": "./src/extension.ts",
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": false,
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeownersBuddy.showMatches",
+        "title": "Show Code Owner Matches for Active File",
+        "category": "CODEOWNERS Buddy"
+      }
+    ]
+  }
+}
