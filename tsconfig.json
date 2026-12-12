@@ -2,6 +2,6 @@
   "include": [],
   "references": [
     { "path": "tsconfig.tooling.json" },
-    { "path": "tsconfig.plugins.json" }
+    { "path": "tsconfig.extensions.json" }
   ]
 }

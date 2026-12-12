@@ -9,5 +9,11 @@ export default base({ tooling: getTsConfigIncludedFiles('./tsconfig.tooling.json
       'unicorn/consistent-boolean-name': ['error', { prefixes: { with: true } }],
     },
   },
-
+  {
+    name: 'overrides-for-extensions',
+    files: ['./extensions/**/*'],
+    rules: {
+      'unicorn/no-top-level-side-effects': 'off',
+    },
+  },
 ]);

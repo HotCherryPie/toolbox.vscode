@@ -1,0 +1,99 @@
+{
+  "name": "code-folding-editor-actions",
+  "publisher": "67",
+  "displayName": "Fold Actions",
+  "description": "Fold actions for editor actions toolbar",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.149.0"
+  },
+  "type": "module",
+  "main": "./extension.ts",
+  "files": [
+    "extension.ts",
+    "icons/"
+  ],
+  "scripts": {
+    "preview": "code ./package.json --extensionDevelopmentPath=\"$PWD\" --enable-proposed-api 67.code-folding-editor-actions",
+    "build-icons": "node ./scripts/build-icons.ts"
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "foldActions.foldAll",
+        "title": "Fold all",
+        "icon": {
+          "light": "icons/fold-0-light.svg",
+          "dark": "icons/fold-0-dark.svg"
+        }
+      },
+      {
+        "command": "foldActions.foldLevel1",
+        "title": "Fold level 1",
+        "icon": {
+          "light": "icons/fold-1-light.svg",
+          "dark": "icons/fold-1-dark.svg"
+        }
+      },
+      {
+        "command": "foldActions.foldLevel2",
+        "title": "Fold level 2",
+        "icon": {
+          "light": "icons/fold-2-light.svg",
+          "dark": "icons/fold-2-dark.svg"
+        }
+      },
+      {
+        "command": "foldActions.foldLevel3",
+        "title": "Fold level 3",
+        "icon": {
+          "light": "icons/fold-3-light.svg",
+          "dark": "icons/fold-3-dark.svg"
+        }
+      },
+      {
+        "command": "foldActions.unfoldAll",
+        "title": "Unfold all",
+        "icon": {
+          "light": "icons/unfold-0-light.svg",
+          "dark": "icons/unfold-0-dark.svg"
+        }
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "foldActions.foldLevel1",
+          "when": "activeEditor == workbench.editors.files.textFileEditor || activeEditor == workbench.editors.textResourceEditor",
+          "group": "navigation@1"
+        },
+        {
+          "command": "foldActions.foldLevel2",
+          "when": "activeEditor == workbench.editors.files.textFileEditor || activeEditor == workbench.editors.textResourceEditor",
+          "group": "navigation@1"
+        },
+        {
+          "command": "foldActions.foldLevel3",
+          "when": "activeEditor == workbench.editors.files.textFileEditor || activeEditor == workbench.editors.textResourceEditor",
+          "group": "navigation@1"
+        },
+        {
+          "command": "foldActions.unfoldAll",
+          "when": "activeEditor == workbench.editors.files.textFileEditor || activeEditor == workbench.editors.textResourceEditor",
+          "group": "navigation@1"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "ultrahtml": "~1.7.0"
+  }
+}
