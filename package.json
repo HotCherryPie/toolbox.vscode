@@ -2,14 +2,10 @@
   "//": "READ package.json.md BEFORE ANY CHANGES!",
   "name": "@(67)/toolbox.vscode",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HotCherryPie/toolbox.vscode.git"
-  },
-  "engines": {
-    "node": ">=26.4.0"
   },
   "devEngines": {
     "runtime": {
@@ -23,6 +19,9 @@
       "onFail": "error"
     }
   },
+  "workspaces": [
+    "extensions/*"
+  ],
   "scripts": {
     "@:eslint-inspect": "eslint --inspect-config",
     "@:node-modules-inspector": "npx node-modules-inspector",
@@ -30,8 +29,8 @@
   },
   "devDependencies": {
     "@(67)/configs.js": "github:HotCherryPie/configs.js#v0.0.0-alpha-34",
-    "@types/node": "~26.6.11",
-    "@types/vscode": "~1.140.0",
+    "@types/node": "~26.6.12",
+    "@types/vscode": "~1.150.0",
     "eslint": "~10.16.0",
     "prettier": "~3.10.2",
     "typescript": "~6.0.3"

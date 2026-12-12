@@ -10,7 +10,6 @@ const unfoldActions = [
   ...Array.from({ length: 9 }, (_, index) => `unfoldLevel${String(index + 1)}`),
 ];
 
-// VS Code renders the four editor/title buttons from package.json before the first click.
 export function activate({ subscriptions }: ExtensionContext): void {
   for (const action of [foldActions, unfoldActions].flat()) {
     subscriptions.push(
