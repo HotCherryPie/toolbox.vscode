@@ -1,0 +1,36 @@
+{
+  "name": "font-inspector",
+  "displayName": "Font Inspector",
+  "description": "Preview and inspect font files.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "type": "module",
+  "main": "./src/extension.ts",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "fontInspector.preview",
+        "displayName": "Font Preview",
+        "selector": [
+          {
+            "filenamePattern": "*.ttf"
+          },
+          {
+            "filenamePattern": "*.otf"
+          },
+          {
+            "filenamePattern": "*.woff"
+          },
+          {
+            "filenamePattern": "*.woff2"
+          }
+        ]
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/vscode": "~1.150.0"
+  }
+}

@@ -23,6 +23,7 @@
     "extensions/*"
   ],
   "scripts": {
+    "create-extensions-link": "ln -s ../extensions .vscode/extensions",
     "@:eslint-inspect": "eslint --inspect-config",
     "@:node-modules-inspector": "npx node-modules-inspector",
     "@:nolyfill": "npx nolyfill"
